@@ -1143,6 +1143,11 @@ public class GamePanel extends JPanel {
         });
         if (!overlay.isOpen()) scheduleBotTurn();
     }
+    
+    @Override
+    public boolean isOptimizedDrawingEnabled() {
+    return false; // the layers overlap, so repaint them together, in order
+    }
 
     // ---------- event handlers ----------
 
