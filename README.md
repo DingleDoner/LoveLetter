@@ -3,7 +3,7 @@ REQUIREMENTS:
 
 RUN STEPS:
 - Open the LoveLetter.exe
-    OR
+- OR
 - Open the LoveLetter.jar
 
 KNOWN ISSUES:
